@@ -1,28 +1,28 @@
 class AgentVault < Formula
   desc "Zero-trust local credential proxy for LLM agents"
   homepage "https://github.com/CrimsonWorks-Inc/agent-vault"
-  version "0.7.0"
+  version "0.8.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.7.0/agent-vault-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6e07de71e151ff38c75123742bd513827c91129278c292d160305f10d2f6fd9a"
+      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.8.0/agent-vault-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "12ae393e11f3be5dff898279f59d9999942ac9c19ad7599de4ae0c0666dfcca8"
     end
     on_intel do
-      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.7.0/agent-vault-0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3bfa1b92fa34896b39c2d99b7e399ea0c9496f154d938d8317f9f6f45218bfe8"
+      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.8.0/agent-vault-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d4718361cc820054ea0dd4e84ccccb4a5fde7720ae8a03f40b5b94d99d86643d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.7.0/agent-vault-0.7.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bbd858076753bd49dd4bc65b756ae5eff6635074ad30ff120a847e1841599af6"
+      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.8.0/agent-vault-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a2e1c0c468e9c598edf0c228f663e1b2abe945e03c432fd79c85a1ea1ae4b21e"
     end
     on_intel do
-      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.7.0/agent-vault-0.7.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2410fc5aba887962c6d90d05e2fcc7e53ff9f29f18e589cbb68c167a9884ffb8"
+      url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v0.8.0/agent-vault-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5946643caf1bf53ce0480399b51f45b205d79227df4605610dfc5ab11d16170a"
     end
   end
 
