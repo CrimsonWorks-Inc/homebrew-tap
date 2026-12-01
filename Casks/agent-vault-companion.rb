@@ -1,6 +1,6 @@
 cask "agent-vault-companion" do
-  version "0.8.0"
-  sha256 "60b99afcc873a776c53749b75c97a19e616dd8da21fe5b68941332d75c86c14f"
+  version "0.9.0"
+  sha256 "df5d4ebe31068b1285c2eae1de77c4d2962c3b319935fd1edd6002c13e34d4e0"
 
   url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v#{version}/agent-vault-companion-#{version}.dmg"
   name "agent-vault companion"
