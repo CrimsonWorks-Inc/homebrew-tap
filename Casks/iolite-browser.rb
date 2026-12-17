@@ -1,6 +1,6 @@
 cask "iolite-browser" do
-  version "0.9.0"
-  sha256 "0840dd37e7f0c7c06a97d8455b90d190c7d675350872c41036fd1d8e884f963d"
+  version "0.9.1"
+  sha256 "b254fabba09fb2410176d6f30e7322b538ff77190c84cb296b2c8e1e8674d10c"
 
   url "https://github.com/CrimsonWorks-Inc/agent-vault/releases/download/v#{version}/iolite-browser-#{version}.dmg"
   name "ioLite Browser"
